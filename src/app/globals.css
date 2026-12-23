@@ -1,0 +1,207 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Inter", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont,
+      "Segoe UI", Roboto, sans-serif;
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+
+  ::selection {
+    background-color: rgba(16, 185, 129, 0.25);
+    color: #044e1d;
+  }
+}
+
+.aurora-sky {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #fbfdfb;
+}
+
+.aurora-wave,
+.aurora-glow,
+.aurora-veil {
+  position: absolute;
+  will-change: transform, opacity;
+}
+
+.aurora-wave {
+  inset: -5%;
+  background: url("/images/aurora-background.jpg") center / cover no-repeat;
+  mix-blend-mode: multiply;
+}
+
+.aurora-wave-top {
+  -webkit-mask-image: radial-gradient(
+    ellipse 86% 70% at 88% 12%,
+    #000 35%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 86% 70% at 88% 12%,
+    #000 35%,
+    transparent 100%
+  );
+  animation: aurora-wave-top 11s ease-in-out infinite alternate;
+}
+
+.aurora-wave-bottom {
+  -webkit-mask-image: radial-gradient(
+    ellipse 86% 70% at 12% 88%,
+    #000 35%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 86% 70% at 12% 88%,
+    #000 35%,
+    transparent 100%
+  );
+  animation: aurora-wave-bottom 13s ease-in-out infinite alternate;
+}
+
+.aurora-wave-full {
+  inset: -14%;
+  opacity: 0.45;
+  -webkit-mask-image:
+    radial-gradient(ellipse 76% 60% at 90% 10%, #000 20%, transparent 100%),
+    radial-gradient(ellipse 76% 60% at 10% 90%, #000 20%, transparent 100%);
+  mask-image:
+    radial-gradient(ellipse 76% 60% at 90% 10%, #000 20%, transparent 100%),
+    radial-gradient(ellipse 76% 60% at 10% 90%, #000 20%, transparent 100%);
+  animation: aurora-wave-full 8s ease-in-out infinite alternate;
+}
+
+.aurora-glow {
+  width: 70%;
+  height: 34%;
+  border-radius: 50%;
+  filter: blur(38px);
+  mix-blend-mode: multiply;
+}
+
+.aurora-glow-top {
+  top: -6%;
+  right: -22%;
+  background: linear-gradient(
+    100deg,
+    transparent,
+    #8cc5a6 45%,
+    #d5efdd 70%,
+    transparent
+  );
+  animation: aurora-glow 9s ease-in-out infinite alternate;
+}
+
+.aurora-glow-bottom {
+  bottom: -6%;
+  left: -24%;
+  background: linear-gradient(
+    100deg,
+    transparent,
+    #b9e2c6 35%,
+    #5fa57e 60%,
+    transparent
+  );
+  animation: aurora-glow 12s ease-in-out -4s infinite alternate-reverse;
+}
+
+.aurora-veil {
+  inset: 0;
+  background: radial-gradient(
+    ellipse 52% 54% at 50% 54%,
+    rgba(255, 255, 255, 0.95) 0,
+    rgba(255, 255, 255, 0.82) 55%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
+
+@keyframes aurora-wave-top {
+  0% {
+    transform: translate3d(-3%, 2%, 0) skewY(-3deg) scale(1.02);
+  }
+  50% {
+    transform: translate3d(2%, -1%, 0) skewY(2deg) scale(1.09, 1.02);
+  }
+  100% {
+    transform: translate3d(4%, 3%, 0) skewY(5deg) scale(1.04, 1.12);
+  }
+}
+
+@keyframes aurora-wave-bottom {
+  0% {
+    transform: translate3d(3%, -2%, 0) skewY(3deg) scale(1.03);
+  }
+  50% {
+    transform: translate3d(-2%, 2%, 0) skewY(-3deg) scale(1.1, 1.03);
+  }
+  100% {
+    transform: translate3d(-4%, -3%, 0) skewY(-5deg) scale(1.04, 1.13);
+  }
+}
+
+@keyframes aurora-wave-full {
+  0% {
+    transform: translate3d(5%, -3%, 0) skewX(-8deg) scale(1.12);
+    opacity: 0.2;
+  }
+  100% {
+    transform: translate3d(-5%, 3%, 0) skewX(8deg) scale(1.05);
+    opacity: 0.6;
+  }
+}
+
+@keyframes aurora-glow {
+  0% {
+    transform: translate3d(-14%, 6%, 0) rotate(-16deg) scaleY(0.8);
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate3d(14%, -6%, 0) rotate(-6deg) scaleY(1.35);
+    opacity: 0.3;
+  }
+}
+
+@media (max-width: 640px) {
+  .aurora-wave {
+    background-size: auto 100%;
+  }
+
+  .aurora-wave-top {
+    background-position: right center;
+  }
+
+  .aurora-wave-bottom {
+    background-position: left center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora-wave,
+  .aurora-glow {
+    animation: none;
+  }
+}
+
+@keyframes shimmer-sweep {
+  0% {
+    transform: translateX(-120%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-20deg);
+  }
+}
+
+.animate-shimmer-sweep {
+  animation: shimmer-sweep 2.8s ease-in-out infinite;
+}

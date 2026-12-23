@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f3f6f5"/><stop offset="1" stop-color="#dce5e5"/></linearGradient>
+  <radialGradient id="light" cx="50%" cy="38%" r="70%"><stop stop-color="#ffffff" stop-opacity=".78"/><stop offset="1" stop-color="#dce6e6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dce3dd"/><stop offset="1" stop-color="#b9c5bf"/></linearGradient>
+  <linearGradient id="edgeL" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9ba9a2"/><stop offset="1" stop-color="#66766f"/></linearGradient>
+  <linearGradient id="edgeR" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#77877f"/><stop offset="1" stop-color="#46564f"/></linearGradient>
+  <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9c7c1"/><stop offset="1" stop-color="#71827c"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#28464a"/><stop offset=".55" stop-color="#5e9b91"/><stop offset="1" stop-color="#1f3438"/></linearGradient>
+  <linearGradient id="yellow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe078"/><stop offset="1" stop-color="#d49a20"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="9"/><feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1"><stop offset=".48" stop-color="#031e11" stop-opacity="0"/><stop offset=".78" stop-color="#063b22" stop-opacity=".28"/><stop offset="1" stop-color="#032513" stop-opacity=".78"/></linearGradient>
+</defs>
+<rect width="640" height="420" fill="url(#bg)"/>
+<rect width="640" height="420" fill="url(#light)"/>
+<ellipse cx="320" cy="340" rx="278" ry="52" fill="#34433d" opacity=".2" filter="url(#shadow)"/>
+<path d="M55 226 320 82 585 226 320 370Z" fill="url(#ground)" stroke="#aab7b0" stroke-width="2"/>
+<path d="M55 226 320 370V397L55 253Z" fill="url(#edgeL)" stroke="#718078" stroke-width="2"/>
+<path d="M320 370 585 226V253L320 397Z" fill="url(#edgeR)" stroke="#58685f" stroke-width="2"/>
+<path d="M77 226 320 94 563 226M85 232 320 360 555 232" fill="none" stroke="#ffffff" stroke-opacity=".32" stroke-width="2"/>
+<g filter="url(#shadow)">
+<g stroke-linejoin="round" stroke-linecap="round">
+  <path d="M112 220 320 105 534 225 326 340Z" fill="#65716e"/>
+  <path d="M112 220 320 105 534 225" fill="none" stroke="#f5f0d7" stroke-width="6" stroke-dasharray="18 17" opacity=".9"/>
+  <path d="M201 166 330 95 433 153 304 225Z" fill="#d9dedb" stroke="#71807b" stroke-width="2"/>
+  <path d="M201 166 304 225 304 291 201 232Z" fill="#c2cbc7" stroke="#74827d" stroke-width="2"/>
+  <path d="M304 225 433 153 433 219 304 291Z" fill="#aebbb7" stroke="#687874" stroke-width="2"/>
+  <path d="M215 169 329 106 418 156 304 219Z" fill="#edf0eb"/>
+  <path d="M323 217 392 179 470 223 401 262Z" fill="#1d6b73" stroke="#174d56" stroke-width="2"/>
+  <path d="M323 217 401 262 401 309 323 265Z" fill="#1a5961"/>
+  <path d="M401 262 470 223 470 268 401 309Z" fill="#12454d"/>
+  <path d="M403 232 432 216 467 236 438 253Z" fill="#d5e4e0"/>
+  <path d="M438 253 467 236V268L438 284Z" fill="#92aaa4"/>
+  <path d="M334 248 372 270V297L334 276Z" fill="#cae2dc"/>
+  <path d="M337 253 366 270" stroke="#ffffff" stroke-width="3"/>
+  <ellipse cx="354" cy="294" rx="17" ry="10" fill="#293535"/><ellipse cx="354" cy="294" rx="7" ry="5" fill="#aebbb7"/>
+  <ellipse cx="428" cy="285" rx="17" ry="10" fill="#293535"/><ellipse cx="428" cy="285" rx="7" ry="5" fill="#aebbb7"/>
+  <path d="M457 252 470 245" stroke="#ffe0a0" stroke-width="4"/>
+  <path d="M230 182 290 216M230 199 290 233M230 216 290 250" stroke="#9aa8a3" stroke-width="2" opacity=".6"/>
+</g></g>
+<rect width="640" height="420" fill="url(#scrim)"/>
+</svg>

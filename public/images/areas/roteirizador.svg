@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f3f6f5"/><stop offset="1" stop-color="#dce5e5"/></linearGradient>
+  <radialGradient id="light" cx="50%" cy="38%" r="70%"><stop stop-color="#ffffff" stop-opacity=".78"/><stop offset="1" stop-color="#dce6e6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dce3dd"/><stop offset="1" stop-color="#b9c5bf"/></linearGradient>
+  <linearGradient id="edgeL" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9ba9a2"/><stop offset="1" stop-color="#66766f"/></linearGradient>
+  <linearGradient id="edgeR" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#77877f"/><stop offset="1" stop-color="#46564f"/></linearGradient>
+  <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9c7c1"/><stop offset="1" stop-color="#71827c"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#28464a"/><stop offset=".55" stop-color="#5e9b91"/><stop offset="1" stop-color="#1f3438"/></linearGradient>
+  <linearGradient id="yellow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe078"/><stop offset="1" stop-color="#d49a20"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="9"/><feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1"><stop offset=".48" stop-color="#031e11" stop-opacity="0"/><stop offset=".78" stop-color="#063b22" stop-opacity=".28"/><stop offset="1" stop-color="#032513" stop-opacity=".78"/></linearGradient>
+</defs>
+<rect width="640" height="420" fill="url(#bg)"/>
+<rect width="640" height="420" fill="url(#light)"/>
+<ellipse cx="320" cy="340" rx="278" ry="52" fill="#34433d" opacity=".2" filter="url(#shadow)"/>
+<path d="M55 226 320 82 585 226 320 370Z" fill="url(#ground)" stroke="#aab7b0" stroke-width="2"/>
+<path d="M55 226 320 370V397L55 253Z" fill="url(#edgeL)" stroke="#718078" stroke-width="2"/>
+<path d="M320 370 585 226V253L320 397Z" fill="url(#edgeR)" stroke="#58685f" stroke-width="2"/>
+<path d="M77 226 320 94 563 226M85 232 320 360 555 232" fill="none" stroke="#ffffff" stroke-opacity=".32" stroke-width="2"/>
+<g filter="url(#shadow)">
+<g stroke-linejoin="round" stroke-linecap="round">
+  <path d="M130 218 320 113 511 220 321 326Z" fill="#697975"/>
+  <path d="M164 199 320 113 483 204 327 291Z" fill="#2f4544" stroke="#b8c4be" stroke-width="5"/>
+  <path d="M178 198 320 120 468 203 326 282Z" fill="#e3e8df"/>
+  <path d="M190 195 222 177 244 189 212 207ZM242 166 276 147 298 160 264 179ZM312 211 346 192 369 205 335 224ZM389 171 424 152 447 165 412 184Z" fill="#b7c8bd"/>
+  <path d="M208 194 262 164 321 198 369 172 421 202" fill="none" stroke="#238c76" stroke-width="7" stroke-dasharray="10 7"/>
+  <path d="M262 164 275 150M321 198 336 181M369 172 382 158" stroke="#238c76" stroke-width="6"/>
+  <circle cx="208" cy="194" r="8" fill="#e66f55"/><circle cx="262" cy="164" r="8" fill="#e6b24e"/><circle cx="321" cy="198" r="8" fill="#e66f55"/><circle cx="369" cy="172" r="8" fill="#e6b24e"/><circle cx="421" cy="202" r="8" fill="#e66f55"/>
+  <path d="M178 199 326 282V309L178 226Z" fill="#53625e" stroke="#3f504c" stroke-width="2"/>
+  <path d="M326 282 468 203V230L326 309Z" fill="#374945" stroke="#3f504c" stroke-width="2"/>
+  <path d="M193 217 321 288M337 277 451 213" stroke="#8d9b95" stroke-width="3"/>
+  <path d="M252 304 318 341 402 294" fill="none" stroke="#e6ede8" stroke-width="4" stroke-dasharray="10 10"/>
+  <path d="M361 297 394 278 438 303 405 322Z" fill="#f1f3ed" stroke="#76847e" stroke-width="2"/>
+  <path d="M361 297 405 322V344L361 319Z" fill="#aebbb5"/>
+  <path d="M405 322 438 303V325L405 344Z" fill="#7e9089"/>
+  <path d="M371 297 393 285 423 302 401 314Z" fill="#2f6267"/>
+  <circle cx="377" cy="321" r="7" fill="#263535"/><circle cx="419" cy="321" r="7" fill="#263535"/>
+</g></g>
+<rect width="640" height="420" fill="url(#scrim)"/>
+</svg>
